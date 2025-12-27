@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .glass-panel {
+        @apply bg-white/65 backdrop-blur-xl border border-white/50;
+    }
+    .hero-pattern {
+        background-color: #fcf8f9;
+        background-image: radial-gradient(#ee2b5b 0.5px, transparent 0.5px), radial-gradient(#ee2b5b 0.5px, #fcf8f9 0.5px);
+        background-size: 20px 20px;
+        background-position: 0 0, 10px 10px;
+        opacity: 0.05;
+    }
+}
+
+.float-animation {
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    @apply font-display bg-background-light text-[#1b0d11] overflow-x-hidden selection:bg-primary selection:text-white;
+}
